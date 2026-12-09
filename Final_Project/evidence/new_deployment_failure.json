@@ -1,0 +1,23 @@
+{
+  "timestamp_utc": "2026-12-09T06:28:26.854134+00:00",
+  "operation": "managed online endpoint/deployment workflow",
+  "status": 200,
+  "headers": {
+    "x-ms-request-id": "fdcc1444-f1ea-411a-ada6-f2773478db3d",
+    "x-ms-correlation-request-id": "fdcc1444-f1ea-411a-ada6-f2773478db3d"
+  },
+  "error": {
+    "error": {
+      "code": "SubscriptionNotRegistered",
+      "message": "Resource provider [N/A] isn't registered with Subscription [N/A]. Please see troubleshooting guide, available here: https://aka.ms/register-resource-provider",
+      "details": [],
+      "additionalInfo": []
+    },
+    "id": "/subscriptions/483b3370-66f6-4b98-b256-e0fab7ad451f/providers/Microsoft.MachineLearningServices/locations/westus2/mfeOperationsStatus/oeidp:fee7ea03-aed6-471f-9a65-288dd2071c1f:5c706dc0-ea96-4fcd-bf0b-726b3b222caa",
+    "name": "oeidp:fee7ea03-aed6-471f-9a65-288dd2071c1f:5c706dc0-ea96-4fcd-bf0b-726b3b222caa",
+    "startTime": "2026-12-09T06:27:55.6741169+00:00",
+    "endTime": "2026-12-09T06:28:01.465009+00:00",
+    "percentComplete": 0,
+    "status": "Failed"
+  }
+}

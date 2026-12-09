@@ -1,0 +1,33 @@
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.16
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.2
+mlflow_version: 2.15.1
+model_size_bytes: 22029912
+model_uuid: 3f801391dba046d9a82ac8c92209194c
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_payload.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "Application mode", "required": true}, {"type":
+    "long", "name": "Course", "required": true}, {"type": "long", "name": "Daytime/evening
+    attendance", "required": true}, {"type": "long", "name": "Previous qualification",
+    "required": true}, {"type": "long", "name": "Application order", "required": true},
+    {"type": "double", "name": "Previous qualification (grade)", "required": true},
+    {"type": "double", "name": "Admission grade", "required": true}, {"type": "long",
+    "name": "Age at enrollment", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "object", "shape": [-1]}}]'
+  params: null
+utc_time_created: '2026-11-20 21:29:25.801455'

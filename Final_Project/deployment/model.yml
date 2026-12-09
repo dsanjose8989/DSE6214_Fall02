@@ -1,0 +1,9 @@
+$schema: https://azuremlschemas.azureedge.net/latest/model.schema.json
+name: dse6214-student-outcomes
+version: '1'
+type: custom_model
+path: ../artifacts/serving_pipeline
+description: Frozen random forest with fitted preprocessing; explicit scoring wrapper. Weights unchanged.
+tags:
+  model_sha256: 47cadfbae7c4f3c1c3fdcde6306094e7f7d1beb4990ff2cb83be8b5f79775795
+  no_refitting: 'true'
