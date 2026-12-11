@@ -1,4 +1,0 @@
-candidate,validation_accuracy,validation_macro_f1
-majority,0.5,0.2222222222222222
-logistic_regression,0.572289156626506,0.43788495319413867
-random_forest,0.5753012048192772,0.4454869099548058

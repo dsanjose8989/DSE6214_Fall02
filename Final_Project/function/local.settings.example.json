@@ -1,9 +1,0 @@
-{
-  "IsEncrypted": false,
-  "Values": {
-    "AzureWebJobsStorage": "<LOCAL_DEVELOPMENT_STORAGE>",
-    "FUNCTIONS_WORKER_RUNTIME": "node",
-    "AML_SCORING_URI": "<LIVE_ENDPOINT_URI>",
-    "AML_ENDPOINT_KEY": "<PRIVATE_APP_SETTING_ONLY>"
-  }
-}
