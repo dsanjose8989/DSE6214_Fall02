@@ -1,0 +1,5 @@
+{
+  "http_status": 200,
+  "response_body": "[\"Graduate\"]",
+  "scoring_uri": "https://endpt-20261211-061941.westus2.inference.ml.azure.com/score"
+}

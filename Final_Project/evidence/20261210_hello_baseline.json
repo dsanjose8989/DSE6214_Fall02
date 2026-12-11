@@ -1,0 +1,7 @@
+{
+  "script_get_status": 401,
+  "hello_get": {
+    "http_status": 200,
+    "body": "{\r\n  \"message\": \"Hello, David!\",\r\n  \"ts\": \"2026-12-11T07:10:29.159Z\"\r\n}"
+  }
+}

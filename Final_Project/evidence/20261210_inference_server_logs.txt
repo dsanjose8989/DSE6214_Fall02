@@ -1,0 +1,78 @@
+Instance status:
+SystemSetup: Succeeded
+UserContainerImagePull: Succeeded
+ModelDownload: Succeeded
+UserContainerStart: Succeeded
+
+Container events:
+Kind: Pod, Name: Pulling, Type: Normal, Time: 2026-12-11T06:58:52.00076Z, Message: Start pulling container image
+Kind: Pod, Name: Downloading, Type: Normal, Time: 2026-12-11T06:58:52.765377Z, Message: Start downloading models
+Kind: Pod, Name: Pulled, Type: Normal, Time: 2026-12-11T06:59:54.221231Z, Message: Container image is pulled successfully
+Kind: Pod, Name: Downloaded, Type: Normal, Time: 2026-12-11T06:59:54.221231Z, Message: Models are downloaded successfully
+Kind: Pod, Name: Created, Type: Normal, Time: 2026-12-11T06:59:54.272079Z, Message: Created container inference-server
+Kind: Pod, Name: Started, Type: Normal, Time: 2026-12-11T06:59:54.317782Z, Message: Started container inference-server
+Kind: Pod, Name: ContainerReady, Type: Normal, Time: 2026-12-11T07:00:14.395428118Z, Message: Container is ready
+
+Container logs:
+Health Port: 31311
+Application Insights Enabled: false
+Application Insights Key: None
+Inferencing HTTP server version: azmlinfsrv/1.6.1
+CORS for the specified origins: None
+Create dedicated endpoint for health: None
+
+
+Server Routes
+---------------
+Liveness Probe: GET   127.0.0.1:31311/
+Score:          POST  127.0.0.1:31311/score
+
+2026-12-11 06:59:57,847 W [63] azmlinfsrv - Found extra keys in the config file that are not supported by the server.
+Extra keys = ['AZUREML_ENTRY_SCRIPT', 'AZUREML_MODEL_DIR', 'HOSTNAME']
+Initializing logger
+2026-12-11 06:59:58,099 I [63] azmlinfsrv - Starting up app insights client
+2026-12-11 06:59:59,284 I [63] azmlinfsrv.user_script - Found user script at /var/azureml-app/code/score.py
+2026-12-11 06:59:59,284 I [63] azmlinfsrv.user_script - run() is not decorated. Server will invoke it with the input in JSON string.
+2026-12-11 06:59:59,284 I [63] azmlinfsrv.user_script - Invoking user's init function
+2026-12-11 06:59:59,660 I [63] azmlinfsrv.user_script - Users's init has completed successfully
+2026-12-11 06:59:59,661 I [63] azmlinfsrv.swagger - Swaggers are prepared for the following versions: [2, 3, 3.1].
+2026-12-11 06:59:59,661 I [63] azmlinfsrv - Scoring timeout is set to 3600000
+2026-12-11 06:59:59,661 I [63] azmlinfsrv - Worker with pid 63 ready for serving traffic
+2026-12-11 07:00:13,600 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:00:13 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:00:13,601 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:00:13 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:00:23,599 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:00:23 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:00:23,600 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:00:23 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:00:33,599 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:00:33 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:00:33,599 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:00:33 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:00:43,599 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:00:43 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:00:43,600 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:00:43 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:00:53,599 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:00:53 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:00:53,599 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:00:53 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:01:03,599 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:01:03 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:01:03,600 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:01:03 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:01:13,599 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:01:13 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:01:13,600 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:01:13 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:01:23,599 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:01:23 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:01:23,600 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:01:23 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:01:33,598 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:01:33 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:01:33,599 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:01:33 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:01:43,598 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:01:43 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:01:43,600 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:01:43 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:01:53,599 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:01:53 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:01:53,600 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:01:53 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:02:03,598 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:02:03 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:02:03,599 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:02:03 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:02:13,108 I [63] azmlinfsrv - POST /score 200 23.076ms 12
+2026-12-11 07:02:13,108 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:02:13 +0000] "POST /score HTTP/1.0" 200 12 "-" "azureml-cli-v2/2.38.1 azure-ai-ml/1.35.2 azsdk-python-core/1.39.0 Python/3.12.16 (Linux-6.1.158.2-microsoft-standard-x86_64-with-glibc2.38) cloud-shell/1.0"
+2026-12-11 07:02:13,598 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:02:13 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:02:13,599 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:02:13 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:02:21,508 I [63] azmlinfsrv - POST /score 200 21.458ms 12
+2026-12-11 07:02:21,508 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:02:21 +0000] "POST /score HTTP/1.0" 200 12 "-" "Python-urllib/3.12"
+2026-12-11 07:02:23,599 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:02:23 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:02:23,600 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:02:23 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:02:33,599 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:02:33 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:02:33,599 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:02:33 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:02:43,599 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:02:43 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+2026-12-11 07:02:43,599 I [63] gunicorn.access - 127.0.0.1 - - [11/Dec/2026:07:02:43 +0000] "GET / HTTP/1.0" 200 7 "-" "kube-probe/1.29"
+
+

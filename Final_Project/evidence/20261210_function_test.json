@@ -1,0 +1,40 @@
+{
+  "tested_at_utc": "2026-12-11T07:13:04.774791+00:00",
+  "function_url": "https://func-lab-dsj-eqdfdyc8fgf8cyhr.westus2-01.azurewebsites.net/api/predict",
+  "sample_request": {
+    "data": [
+      {
+        "Application mode": 17,
+        "Course": 9670,
+        "Daytime/evening attendance": 1,
+        "Previous qualification": 1,
+        "Application order": 1,
+        "Previous qualification (grade)": 118.0,
+        "Admission grade": 113.5,
+        "Age at enrollment": 19
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "http_status": 200,
+      "body": "[\r\n  \"Graduate\"\r\n]"
+    }
+  ],
+  "prediction": {
+    "http_status": 200,
+    "body": "[\r\n  \"Graduate\"\r\n]",
+    "date": "Fri, 11 Dec 2026 07:13:11 GMT"
+  },
+  "hello_after": {
+    "http_status": 200,
+    "body": "{\r\n  \"message\": \"Hello, David!\",\r\n  \"ts\": \"2026-12-11T07:13:12.087Z\"\r\n}"
+  },
+  "invalid_input": {
+    "http_status": 400,
+    "body": "{\r\n  \"error\": \"Invalid enrollment fields.\"\r\n}"
+  },
+  "without_function_key": {
+    "http_status": 401
+  }
+}

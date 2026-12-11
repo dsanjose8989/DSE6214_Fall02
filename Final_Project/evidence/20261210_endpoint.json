@@ -1,0 +1,13 @@
+{
+  "identity": {
+    "principal_id": "ac1823d3-8675-4593-8db3-31fdd92b3f0c",
+    "tenant_id": "57e1236c-0fa3-4739-9edf-fd0721c8744d",
+    "type": "system_assigned"
+  },
+  "name": "endpt-20261211-061941",
+  "state": "Succeeded",
+  "traffic": {
+    "blue": 100
+  },
+  "uri": "https://endpt-20261211-061941.westus2.inference.ml.azure.com/score"
+}

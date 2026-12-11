@@ -1,0 +1,6 @@
+$schema: https://azuremlschemas.azureedge.net/latest/environment.schema.json
+name: dse6214-rf-serving
+version: '1'
+image: mcr.microsoft.com/azureml/curated/mlflow-py312-inference:51
+conda_file: ./conda.yaml
+description: Corrected Azure build completed as imgbldrun_264f11f; reuse this version without rebuilding.

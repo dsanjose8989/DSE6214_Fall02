@@ -1,0 +1,5 @@
+WARNING: A Cloud Shell credential problem occurred. When you report the issue with the error below, please mention the hostname 'SandboxHost-639325584817533147'
+ERROR: Audience https://api.applicationinsights.io is not a supported MSI token audience.
+Run the command below to authenticate interactively; additional arguments may be added as needed:
+az logout
+az login --scope "https://api.applicationinsights.io/.default"

@@ -1,0 +1,14 @@
+{
+  "endTime": "2026-12-11T06:43:44.4318092+00:00",
+  "error": {
+    "additionalInfo": [],
+    "code": "ImageBuildFailure",
+    "details": [],
+    "message": "Authorization failed for container registry to access image details. Make sure that the container registry associated with the Environment is not unintentionally private, or if this container registry is behind a private network, ensure that it has been set up properly. Otherwise, please try running resync keys on your workspace and retry. Please see troubleshooting guide, available here: https://aka.ms/oe-tsg#error-imagebuildfailure"
+  },
+  "id": "/subscriptions/483b3370-66f6-4b98-b256-e0fab7ad451f/providers/Microsoft.MachineLearningServices/locations/westus2/mfeOperationsStatus/odidp:fee7ea03-aed6-471f-9a65-288dd2071c1f:0dbf67af-aedf-4372-b186-561d0a5f05a8",
+  "name": "odidp:fee7ea03-aed6-471f-9a65-288dd2071c1f:0dbf67af-aedf-4372-b186-561d0a5f05a8",
+  "percentComplete": 0.0,
+  "startTime": "2026-12-11T06:43:03.8673527+00:00",
+  "status": "Failed"
+}

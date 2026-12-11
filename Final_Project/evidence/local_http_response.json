@@ -1,0 +1,18 @@
+{
+  "status": 200,
+  "response": [
+    "Graduate",
+    "Graduate",
+    "Graduate"
+  ],
+  "training_examples": 3,
+  "frozen_expected": [
+    "Graduate",
+    "Graduate",
+    "Graduate"
+  ],
+  "heldout_data_used": false,
+  "server_version": "1.5.1",
+  "gunicorn": "23.0.0",
+  "matches_saved_results": true
+}

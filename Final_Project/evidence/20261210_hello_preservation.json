@@ -1,0 +1,7 @@
+{
+  "config": true,
+  "language": true,
+  "script_href": true,
+  "invoke_url_template": true,
+  "isDisabled": true
+}

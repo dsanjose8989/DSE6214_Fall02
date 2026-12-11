@@ -1,0 +1,53 @@
+{
+  "app_insights_enabled": false,
+  "code_configuration": {
+    "code": "/subscriptions/483b3370-66f6-4b98-b256-e0fab7ad451f/resourceGroups/rg-ml-davidsanjose/providers/Microsoft.MachineLearningServices/workspaces/mlw-davidsanjose-final/codes/7a228f9f-45c5-4747-b0df-e505af900fa9/versions/1",
+    "scoring_script": "score.py"
+  },
+  "creation_context": {
+    "created_at": "2026-12-11T06:54:41.702792+00:00",
+    "created_by": "David SanJose",
+    "last_modified_at": "2026-12-11T06:54:41.702794+00:00"
+  },
+  "egress_public_network_access": "enabled",
+  "endpoint_name": "endpt-20261211-061941",
+  "environment": "azureml://registries/azureml/environments/sklearn-1.5/versions/58",
+  "environment_variables": {
+    "AML_APP_ROOT": "/var/azureml-app/code",
+    "AZUREML_ENTRY_SCRIPT": "score.py",
+    "AZUREML_MODEL_DIR": "/var/azureml-app/azureml-models/dse6214-student-outcomes/1"
+  },
+  "id": "/subscriptions/483b3370-66f6-4b98-b256-e0fab7ad451f/resourceGroups/rg-ml-davidsanjose/providers/Microsoft.MachineLearningServices/workspaces/mlw-davidsanjose-final/onlineEndpoints/endpt-20261211-061941/deployments/blue",
+  "instance_count": 1,
+  "instance_type": "Standard_D2as_v4",
+  "liveness_probe": {
+    "failure_threshold": 30,
+    "initial_delay": 10,
+    "period": 10,
+    "success_threshold": 1,
+    "timeout": 2
+  },
+  "model": "azureml:/subscriptions/483b3370-66f6-4b98-b256-e0fab7ad451f/resourceGroups/rg-ml-davidsanjose/providers/Microsoft.MachineLearningServices/workspaces/mlw-davidsanjose-final/models/dse6214-student-outcomes/versions/1",
+  "name": "blue",
+  "properties": {
+    "AzureAsyncOperationUri": "https://management.azure.com/subscriptions/483b3370-66f6-4b98-b256-e0fab7ad451f/providers/Microsoft.MachineLearningServices/locations/westus2/mfeOperationsStatus/odidp:fee7ea03-aed6-471f-9a65-288dd2071c1f:6084671f-c9b9-4418-8a34-1c8c6aba231f?api-version=2023-04-01-preview"
+  },
+  "provisioning_state": "Succeeded",
+  "readiness_probe": {
+    "failure_threshold": 30,
+    "initial_delay": 10,
+    "period": 10,
+    "success_threshold": 1,
+    "timeout": 2
+  },
+  "request_settings": {
+    "max_concurrent_requests_per_instance": 1,
+    "request_timeout_ms": 5000
+  },
+  "resourceGroup": "rg-ml-davidsanjose",
+  "scale_settings": {
+    "type": "default"
+  },
+  "tags": {},
+  "type": "managed"
+}

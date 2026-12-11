@@ -1,0 +1,127 @@
+[
+  {
+    "stage": "Endpoint attempt 1",
+    "utc": "2026-11-24T20:27:32Z",
+    "result": "Failed",
+    "code": "SubscriptionNotRegistered [N/A]",
+    "correlation_id": "cbcca604-9718-4d89-a90a-5161e58f3088",
+    "evidence": "azure_failure.json"
+  },
+  {
+    "stage": "Endpoint attempt 2",
+    "utc": "2026-12-09T06:28:01Z",
+    "result": "Failed",
+    "code": "SubscriptionNotRegistered [N/A]",
+    "correlation_id": "fdcc1444-f1ea-411a-ada6-f2773478db3d",
+    "evidence": "new_deployment_failure.json"
+  },
+  {
+    "stage": "New endpoint after prerequisite checks",
+    "utc": "2026-12-11T06:20:03Z",
+    "result": "Succeeded",
+    "evidence": "20261210_endpoint.json",
+    "time_note": "Timestamp is CLI request start; evidence is subsequent successful state."
+  },
+  {
+    "stage": "Custom environment deployment",
+    "operation": {
+      "endTime": "2026-12-11T06:22:50.2023514+00:00",
+      "error": {
+        "additionalInfo": [],
+        "code": "ImageBuildFailure",
+        "details": [],
+        "message": "Authorization failed for container registry to access image details. Make sure that the container registry associated with the Environment is not unintentionally private, or if this container registry is behind a private network, ensure that it has been set up properly. Otherwise, please try running resync keys on your workspace and retry. Please see troubleshooting guide, available here: https://aka.ms/oe-tsg#error-imagebuildfailure"
+      },
+      "id": "/subscriptions/483b3370-66f6-4b98-b256-e0fab7ad451f/providers/Microsoft.MachineLearningServices/locations/westus2/mfeOperationsStatus/odidp:fee7ea03-aed6-471f-9a65-288dd2071c1f:54644258-4da7-4799-91f8-b5025c36e294",
+      "name": "odidp:fee7ea03-aed6-471f-9a65-288dd2071c1f:54644258-4da7-4799-91f8-b5025c36e294",
+      "percentComplete": 0.0,
+      "startTime": "2026-12-11T06:22:09.6429698+00:00",
+      "status": "Failed"
+    },
+    "result": "Failed"
+  },
+  {
+    "stage": "Key sync and fresh custom-environment retry",
+    "sync_exit_code": 0,
+    "operation": {
+      "endTime": "2026-12-11T06:43:44.4318092+00:00",
+      "error": {
+        "additionalInfo": [],
+        "code": "ImageBuildFailure",
+        "details": [],
+        "message": "Authorization failed for container registry to access image details. Make sure that the container registry associated with the Environment is not unintentionally private, or if this container registry is behind a private network, ensure that it has been set up properly. Otherwise, please try running resync keys on your workspace and retry. Please see troubleshooting guide, available here: https://aka.ms/oe-tsg#error-imagebuildfailure"
+      },
+      "id": "/subscriptions/483b3370-66f6-4b98-b256-e0fab7ad451f/providers/Microsoft.MachineLearningServices/locations/westus2/mfeOperationsStatus/odidp:fee7ea03-aed6-471f-9a65-288dd2071c1f:0dbf67af-aedf-4372-b186-561d0a5f05a8",
+      "name": "odidp:fee7ea03-aed6-471f-9a65-288dd2071c1f:0dbf67af-aedf-4372-b186-561d0a5f05a8",
+      "percentComplete": 0.0,
+      "startTime": "2026-12-11T06:43:03.8673527+00:00",
+      "status": "Failed"
+    },
+    "result": "Failed"
+  },
+  {
+    "stage": "Public curated sklearn-1.5 version 58",
+    "operation": {
+      "endTime": "2026-12-11T07:00:54.7289923+00:00",
+      "id": "/subscriptions/483b3370-66f6-4b98-b256-e0fab7ad451f/providers/Microsoft.MachineLearningServices/locations/westus2/mfeOperationsStatus/odidp:fee7ea03-aed6-471f-9a65-288dd2071c1f:6084671f-c9b9-4418-8a34-1c8c6aba231f",
+      "name": "odidp:fee7ea03-aed6-471f-9a65-288dd2071c1f:6084671f-c9b9-4418-8a34-1c8c6aba231f",
+      "percentComplete": 0.0,
+      "startTime": "2026-12-11T06:54:41.9529417+00:00",
+      "status": "Succeeded"
+    },
+    "result": "Succeeded"
+  },
+  {
+    "stage": "Direct live HTTP inference",
+    "http": {
+      "http_status": 200,
+      "response_body": "[\"Graduate\"]",
+      "scoring_uri": "https://endpt-20261211-061941.westus2.inference.ml.azure.com/score"
+    },
+    "result": "Succeeded"
+  },
+  {
+    "stage": "Function integration and hello preservation",
+    "http": {
+      "tested_at_utc": "2026-12-11T07:13:04.774791+00:00",
+      "function_url": "https://func-lab-dsj-eqdfdyc8fgf8cyhr.westus2-01.azurewebsites.net/api/predict",
+      "sample_request": {
+        "data": [
+          {
+            "Application mode": 17,
+            "Course": 9670,
+            "Daytime/evening attendance": 1,
+            "Previous qualification": 1,
+            "Application order": 1,
+            "Previous qualification (grade)": 118.0,
+            "Admission grade": 113.5,
+            "Age at enrollment": 19
+          }
+        ]
+      },
+      "attempts": [
+        {
+          "http_status": 200,
+          "body": "[\r\n  \"Graduate\"\r\n]"
+        }
+      ],
+      "prediction": {
+        "http_status": 200,
+        "body": "[\r\n  \"Graduate\"\r\n]",
+        "date": "Fri, 11 Dec 2026 07:13:11 GMT"
+      },
+      "hello_after": {
+        "http_status": 200,
+        "body": "{\r\n  \"message\": \"Hello, David!\",\r\n  \"ts\": \"2026-12-11T07:13:12.087Z\"\r\n}"
+      },
+      "invalid_input": {
+        "http_status": 400,
+        "body": "{\r\n  \"error\": \"Invalid enrollment fields.\"\r\n}"
+      },
+      "without_function_key": {
+        "http_status": 401
+      }
+    },
+    "result": "Succeeded"
+  }
+]

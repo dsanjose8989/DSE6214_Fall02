@@ -1,0 +1,10 @@
+$schema: https://azuremlschemas.azureedge.net/latest/managedOnlineDeployment.schema.json
+name: blue
+endpoint_name: endpt-20261211-061941
+model: azureml:dse6214-student-outcomes:1
+environment: azureml://registries/azureml/environments/sklearn-1.5/labels/latest
+code_configuration:
+  code: ../code
+  scoring_script: score.py
+instance_type: Standard_D2as_v4
+instance_count: 1
