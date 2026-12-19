@@ -2,15 +2,17 @@
 
 David L. San Jose, DSE6214 Cloud Computing, December 2026.
 
-**Draft updated December 10 HST: live Azure ML deployment and Azure Function integration succeeded.** This folder preserves the complete progression: two failed endpoint-creation attempts, later custom-environment ImageBuildFailure, unsuccessful workspace-key synchronization workaround, and successful serving through public curated sklearn-1.5 version 58.
+**Final project: live Azure ML deployment and Azure Function integration succeeded.** This folder preserves the complete progression: two failed endpoint-creation attempts, later custom-environment ImageBuildFailure, unsuccessful workspace-key synchronization workaround, and successful serving through public curated sklearn-1.5 version 58.
 
-- [Read the report PDF](DSE6214_Final_Project_SanJose_Draft.pdf)
-- [Open the matching notebook](DSE6214_Final_Project_SanJose_Draft.ipynb)
+- [Read the revised report PDF](DSE6214_Final_Project_SanJose_Draft.pdf)
+- [Open the revised matching notebook](DSE6214_Final_Project_SanJose_Draft.ipynb)
 - [Read the Markdown report](REPORT.md)
 - [Deployment history and final status](DEPLOYMENT_STATUS.md)
 - [New evidence index](evidence/20261210_EVIDENCE_INDEX.md)
 - [Full attempt timeline](evidence/20261210_attempt_timeline.json)
 - [Live Function test and hello preservation](evidence/20261210_function_test.json)
+
+The PDF and notebook retain their historical filenames so existing links keep working. Screenshots and evidence logs redact account and subscription details where noted; test outcomes are unchanged.
 
 ## Final observed serving state
 
@@ -42,7 +44,7 @@ The notebook is a report with embedded figures, not an automatic training or dep
 
 Original endpoint errors are preserved in `evidence/azure_failure.json` and `evidence/new_deployment_failure.json`. New evidence uses the 20261210 prefix, reflecting the HST work date. Operation timestamps use UTC. Failed-attempt cleanup screenshots describe those earlier attempts, not the final live state.
 
-The repository is public. No ML key or Function key is committed. Live endpoints require authentication; the ML replica continues to incur charges until removed. Scaling, blue/green rollout, load testing and Application Insights trace export were not demonstrated; the report explains the trace-export authentication limitation.
+The repository is public. No ML key or Function key is committed. The recorded endpoint and Function tests required authentication. These are saved results, not a live service. Scaling, blue/green rollout, load testing and Application Insights trace export were not demonstrated; the report explains the trace-export authentication limitation.
 
 ## Data attribution
 
